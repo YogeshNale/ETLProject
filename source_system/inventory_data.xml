@@ -1,0 +1,903 @@
+<?xml version='1.0' encoding='utf-8'?>
+<inventory>
+  <item>
+    <product_id>P0001</product_id>
+    <product_name>Nova Electronic Item 001</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>15</quantity_on_hand>
+    <reorder_level>5</reorder_level>
+    <last_updated>2026-11-15</last_updated>
+  </item>
+  <item>
+    <product_id>P0002</product_id>
+    <product_name>Apex Home Item 002</product_name>
+    <category>Home</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>17</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-11-03</last_updated>
+  </item>
+  <item>
+    <product_id>P0003</product_id>
+    <product_name>Orion Office Item 003</product_name>
+    <category>Office</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>220</quantity_on_hand>
+    <reorder_level>28</reorder_level>
+    <last_updated>2026-11-22</last_updated>
+  </item>
+  <item>
+    <product_id>P0004</product_id>
+    <product_name>Zenith Clothing Item 004</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>18</quantity_on_hand>
+    <reorder_level>28</reorder_level>
+    <last_updated>2026-12-03</last_updated>
+  </item>
+  <item>
+    <product_id>P0005</product_id>
+    <product_name>Vertex Sport Item 005</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>60</quantity_on_hand>
+    <reorder_level>7</reorder_level>
+    <last_updated>2026-11-18</last_updated>
+  </item>
+  <item>
+    <product_id>P0006</product_id>
+    <product_name>Everest Grocery Item 006</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>171</quantity_on_hand>
+    <reorder_level>6</reorder_level>
+    <last_updated>2026-12-02</last_updated>
+  </item>
+  <item>
+    <product_id>P0007</product_id>
+    <product_name>Nimbus Electronic Item 007</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>54</quantity_on_hand>
+    <reorder_level>11</reorder_level>
+    <last_updated>2026-12-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0008</product_id>
+    <product_name>Pioneer Home Item 008</product_name>
+    <category>Home</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>33</quantity_on_hand>
+    <reorder_level>24</reorder_level>
+    <last_updated>2026-12-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0009</product_id>
+    <product_name>Nova Office Item 009</product_name>
+    <category>Office</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>147</quantity_on_hand>
+    <reorder_level>11</reorder_level>
+    <last_updated>2026-12-01</last_updated>
+  </item>
+  <item>
+    <product_id>P0010</product_id>
+    <product_name>Apex Clothing Item 010</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>62</quantity_on_hand>
+    <reorder_level>27</reorder_level>
+    <last_updated>2026-12-01</last_updated>
+  </item>
+  <item>
+    <product_id>P0011</product_id>
+    <product_name>Orion Sport Item 011</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>206</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-11-27</last_updated>
+  </item>
+  <item>
+    <product_id>P0012</product_id>
+    <product_name>Zenith Grocery Item 012</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>48</quantity_on_hand>
+    <reorder_level>13</reorder_level>
+    <last_updated>2026-11-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0013</product_id>
+    <product_name>Vertex Electronic Item 013</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>24</quantity_on_hand>
+    <reorder_level>5</reorder_level>
+    <last_updated>2026-11-28</last_updated>
+  </item>
+  <item>
+    <product_id>P0014</product_id>
+    <product_name>Everest Home Item 014</product_name>
+    <category>Home</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>90</quantity_on_hand>
+    <reorder_level>10</reorder_level>
+    <last_updated>2026-11-28</last_updated>
+  </item>
+  <item>
+    <product_id>P0015</product_id>
+    <product_name>Nimbus Office Item 015</product_name>
+    <category>Office</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>105</quantity_on_hand>
+    <reorder_level>15</reorder_level>
+    <last_updated>2026-11-30</last_updated>
+  </item>
+  <item>
+    <product_id>P0016</product_id>
+    <product_name>Pioneer Clothing Item 016</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>221</quantity_on_hand>
+    <reorder_level>11</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0017</product_id>
+    <product_name>Nova Sport Item 017</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>172</quantity_on_hand>
+    <reorder_level>15</reorder_level>
+    <last_updated>2026-11-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0018</product_id>
+    <product_name>Apex Grocery Item 018</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>15</quantity_on_hand>
+    <reorder_level>17</reorder_level>
+    <last_updated>2026-11-26</last_updated>
+  </item>
+  <item>
+    <product_id>P0019</product_id>
+    <product_name>Orion Electronic Item 019</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>186</quantity_on_hand>
+    <reorder_level>16</reorder_level>
+    <last_updated>2026-11-22</last_updated>
+  </item>
+  <item>
+    <product_id>P0020</product_id>
+    <product_name>Zenith Home Item 020</product_name>
+    <category>Home</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>204</quantity_on_hand>
+    <reorder_level>30</reorder_level>
+    <last_updated>2026-11-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0021</product_id>
+    <product_name>Vertex Office Item 021</product_name>
+    <category>Office</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>63</quantity_on_hand>
+    <reorder_level>19</reorder_level>
+    <last_updated>2026-11-13</last_updated>
+  </item>
+  <item>
+    <product_id>P0022</product_id>
+    <product_name>Everest Clothing Item 022</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>48</quantity_on_hand>
+    <reorder_level>17</reorder_level>
+    <last_updated>2026-12-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0023</product_id>
+    <product_name>Nimbus Sport Item 023</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>114</quantity_on_hand>
+    <reorder_level>14</reorder_level>
+    <last_updated>2026-11-09</last_updated>
+  </item>
+  <item>
+    <product_id>P0024</product_id>
+    <product_name>Pioneer Grocery Item 024</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>108</quantity_on_hand>
+    <reorder_level>24</reorder_level>
+    <last_updated>2026-11-12</last_updated>
+  </item>
+  <item>
+    <product_id>P0025</product_id>
+    <product_name>Nova Electronic Item 025</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>71</quantity_on_hand>
+    <reorder_level>16</reorder_level>
+    <last_updated>2026-11-30</last_updated>
+  </item>
+  <item>
+    <product_id>P0026</product_id>
+    <product_name>Apex Home Item 026</product_name>
+    <category>Home</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>63</quantity_on_hand>
+    <reorder_level>27</reorder_level>
+    <last_updated>2026-11-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0027</product_id>
+    <product_name>Orion Office Item 027</product_name>
+    <category>Office</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>113</quantity_on_hand>
+    <reorder_level>26</reorder_level>
+    <last_updated>2026-12-06</last_updated>
+  </item>
+  <item>
+    <product_id>P0028</product_id>
+    <product_name>Zenith Clothing Item 028</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>25</quantity_on_hand>
+    <reorder_level>14</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0029</product_id>
+    <product_name>Vertex Sport Item 029</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>166</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-12-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0030</product_id>
+    <product_name>Everest Grocery Item 030</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>214</quantity_on_hand>
+    <reorder_level>17</reorder_level>
+    <last_updated>2026-11-01</last_updated>
+  </item>
+  <item>
+    <product_id>P0031</product_id>
+    <product_name>Nimbus Electronic Item 031</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>248</quantity_on_hand>
+    <reorder_level>25</reorder_level>
+    <last_updated>2026-11-06</last_updated>
+  </item>
+  <item>
+    <product_id>P0032</product_id>
+    <product_name>Pioneer Home Item 032</product_name>
+    <category>Home</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>237</quantity_on_hand>
+    <reorder_level>10</reorder_level>
+    <last_updated>2026-11-16</last_updated>
+  </item>
+  <item>
+    <product_id>P0033</product_id>
+    <product_name>Nova Office Item 033</product_name>
+    <category>Office</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>42</quantity_on_hand>
+    <reorder_level>11</reorder_level>
+    <last_updated>2026-11-27</last_updated>
+  </item>
+  <item>
+    <product_id>P0034</product_id>
+    <product_name>Apex Clothing Item 034</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>124</quantity_on_hand>
+    <reorder_level>27</reorder_level>
+    <last_updated>2026-12-01</last_updated>
+  </item>
+  <item>
+    <product_id>P0035</product_id>
+    <product_name>Orion Sport Item 035</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>54</quantity_on_hand>
+    <reorder_level>25</reorder_level>
+    <last_updated>2026-11-26</last_updated>
+  </item>
+  <item>
+    <product_id>P0036</product_id>
+    <product_name>Zenith Grocery Item 036</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>231</quantity_on_hand>
+    <reorder_level>25</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0037</product_id>
+    <product_name>Vertex Electronic Item 037</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>42</quantity_on_hand>
+    <reorder_level>28</reorder_level>
+    <last_updated>2026-11-25</last_updated>
+  </item>
+  <item>
+    <product_id>P0038</product_id>
+    <product_name>Everest Home Item 038</product_name>
+    <category>Home</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>0</quantity_on_hand>
+    <reorder_level>19</reorder_level>
+    <last_updated>2026-11-25</last_updated>
+  </item>
+  <item>
+    <product_id>P0039</product_id>
+    <product_name>Nimbus Office Item 039</product_name>
+    <category>Office</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>67</quantity_on_hand>
+    <reorder_level>25</reorder_level>
+    <last_updated>2026-11-30</last_updated>
+  </item>
+  <item>
+    <product_id>P0040</product_id>
+    <product_name>Pioneer Clothing Item 040</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>73</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-11-28</last_updated>
+  </item>
+  <item>
+    <product_id>P0041</product_id>
+    <product_name>Nova Sport Item 041</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>178</quantity_on_hand>
+    <reorder_level>29</reorder_level>
+    <last_updated>2026-12-06</last_updated>
+  </item>
+  <item>
+    <product_id>P0042</product_id>
+    <product_name>Apex Grocery Item 042</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>169</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-12-02</last_updated>
+  </item>
+  <item>
+    <product_id>P0043</product_id>
+    <product_name>Orion Electronic Item 043</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>39</quantity_on_hand>
+    <reorder_level>30</reorder_level>
+    <last_updated>2026-11-13</last_updated>
+  </item>
+  <item>
+    <product_id>P0044</product_id>
+    <product_name>Zenith Home Item 044</product_name>
+    <category>Home</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>75</quantity_on_hand>
+    <reorder_level>13</reorder_level>
+    <last_updated>2026-11-14</last_updated>
+  </item>
+  <item>
+    <product_id>P0045</product_id>
+    <product_name>Vertex Office Item 045</product_name>
+    <category>Office</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>247</quantity_on_hand>
+    <reorder_level>23</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0046</product_id>
+    <product_name>Everest Clothing Item 046</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>148</quantity_on_hand>
+    <reorder_level>15</reorder_level>
+    <last_updated>2026-12-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0047</product_id>
+    <product_name>Nimbus Sport Item 047</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>15</quantity_on_hand>
+    <reorder_level>20</reorder_level>
+    <last_updated>2026-11-21</last_updated>
+  </item>
+  <item>
+    <product_id>P0048</product_id>
+    <product_name>Pioneer Grocery Item 048</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>14</quantity_on_hand>
+    <reorder_level>25</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0049</product_id>
+    <product_name>Nova Electronic Item 049</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>149</quantity_on_hand>
+    <reorder_level>13</reorder_level>
+    <last_updated>2026-12-01</last_updated>
+  </item>
+  <item>
+    <product_id>P0050</product_id>
+    <product_name>Apex Home Item 050</product_name>
+    <category>Home</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>128</quantity_on_hand>
+    <reorder_level>28</reorder_level>
+    <last_updated>2026-12-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0051</product_id>
+    <product_name>Orion Office Item 051</product_name>
+    <category>Office</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>40</quantity_on_hand>
+    <reorder_level>13</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0052</product_id>
+    <product_name>Zenith Clothing Item 052</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>245</quantity_on_hand>
+    <reorder_level>18</reorder_level>
+    <last_updated>2026-12-03</last_updated>
+  </item>
+  <item>
+    <product_id>P0053</product_id>
+    <product_name>Vertex Sport Item 053</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>20</quantity_on_hand>
+    <reorder_level>17</reorder_level>
+    <last_updated>2026-11-12</last_updated>
+  </item>
+  <item>
+    <product_id>P0054</product_id>
+    <product_name>Everest Grocery Item 054</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>17</quantity_on_hand>
+    <reorder_level>9</reorder_level>
+    <last_updated>2026-11-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0055</product_id>
+    <product_name>Nimbus Electronic Item 055</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>172</quantity_on_hand>
+    <reorder_level>7</reorder_level>
+    <last_updated>2026-11-16</last_updated>
+  </item>
+  <item>
+    <product_id>P0056</product_id>
+    <product_name>Pioneer Home Item 056</product_name>
+    <category>Home</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>103</quantity_on_hand>
+    <reorder_level>8</reorder_level>
+    <last_updated>2026-11-08</last_updated>
+  </item>
+  <item>
+    <product_id>P0057</product_id>
+    <product_name>Nova Office Item 057</product_name>
+    <category>Office</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>241</quantity_on_hand>
+    <reorder_level>10</reorder_level>
+    <last_updated>2026-12-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0058</product_id>
+    <product_name>Apex Clothing Item 058</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>63</quantity_on_hand>
+    <reorder_level>18</reorder_level>
+    <last_updated>2026-11-03</last_updated>
+  </item>
+  <item>
+    <product_id>P0059</product_id>
+    <product_name>Orion Sport Item 059</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>158</quantity_on_hand>
+    <reorder_level>17</reorder_level>
+    <last_updated>2026-11-06</last_updated>
+  </item>
+  <item>
+    <product_id>P0060</product_id>
+    <product_name>Zenith Grocery Item 060</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>107</quantity_on_hand>
+    <reorder_level>19</reorder_level>
+    <last_updated>2026-12-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0061</product_id>
+    <product_name>Vertex Electronic Item 061</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>133</quantity_on_hand>
+    <reorder_level>22</reorder_level>
+    <last_updated>2026-11-21</last_updated>
+  </item>
+  <item>
+    <product_id>P0062</product_id>
+    <product_name>Everest Home Item 062</product_name>
+    <category>Home</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>239</quantity_on_hand>
+    <reorder_level>5</reorder_level>
+    <last_updated>2026-11-17</last_updated>
+  </item>
+  <item>
+    <product_id>P0063</product_id>
+    <product_name>Nimbus Office Item 063</product_name>
+    <category>Office</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>52</quantity_on_hand>
+    <reorder_level>8</reorder_level>
+    <last_updated>2026-11-21</last_updated>
+  </item>
+  <item>
+    <product_id>P0064</product_id>
+    <product_name>Pioneer Clothing Item 064</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>61</quantity_on_hand>
+    <reorder_level>22</reorder_level>
+    <last_updated>2026-11-17</last_updated>
+  </item>
+  <item>
+    <product_id>P0065</product_id>
+    <product_name>Nova Sport Item 065</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>101</quantity_on_hand>
+    <reorder_level>29</reorder_level>
+    <last_updated>2026-11-09</last_updated>
+  </item>
+  <item>
+    <product_id>P0066</product_id>
+    <product_name>Apex Grocery Item 066</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>171</quantity_on_hand>
+    <reorder_level>8</reorder_level>
+    <last_updated>2026-11-20</last_updated>
+  </item>
+  <item>
+    <product_id>P0067</product_id>
+    <product_name>Orion Electronic Item 067</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>117</quantity_on_hand>
+    <reorder_level>10</reorder_level>
+    <last_updated>2026-11-21</last_updated>
+  </item>
+  <item>
+    <product_id>P0068</product_id>
+    <product_name>Zenith Home Item 068</product_name>
+    <category>Home</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>237</quantity_on_hand>
+    <reorder_level>28</reorder_level>
+    <last_updated>2026-11-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0069</product_id>
+    <product_name>Vertex Office Item 069</product_name>
+    <category>Office</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>2</quantity_on_hand>
+    <reorder_level>13</reorder_level>
+    <last_updated>2026-11-30</last_updated>
+  </item>
+  <item>
+    <product_id>P0070</product_id>
+    <product_name>Everest Clothing Item 070</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>159</quantity_on_hand>
+    <reorder_level>29</reorder_level>
+    <last_updated>2026-12-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0071</product_id>
+    <product_name>Nimbus Sport Item 071</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>25</quantity_on_hand>
+    <reorder_level>8</reorder_level>
+    <last_updated>2026-11-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0072</product_id>
+    <product_name>Pioneer Grocery Item 072</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>137</quantity_on_hand>
+    <reorder_level>14</reorder_level>
+    <last_updated>2026-11-14</last_updated>
+  </item>
+  <item>
+    <product_id>P0073</product_id>
+    <product_name>Nova Electronic Item 073</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>129</quantity_on_hand>
+    <reorder_level>21</reorder_level>
+    <last_updated>2026-11-17</last_updated>
+  </item>
+  <item>
+    <product_id>P0074</product_id>
+    <product_name>Apex Home Item 074</product_name>
+    <category>Home</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>33</quantity_on_hand>
+    <reorder_level>9</reorder_level>
+    <last_updated>2026-11-23</last_updated>
+  </item>
+  <item>
+    <product_id>P0075</product_id>
+    <product_name>Orion Office Item 075</product_name>
+    <category>Office</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>225</quantity_on_hand>
+    <reorder_level>10</reorder_level>
+    <last_updated>2026-11-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0076</product_id>
+    <product_name>Zenith Clothing Item 076</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>225</quantity_on_hand>
+    <reorder_level>29</reorder_level>
+    <last_updated>2026-11-16</last_updated>
+  </item>
+  <item>
+    <product_id>P0077</product_id>
+    <product_name>Vertex Sport Item 077</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>94</quantity_on_hand>
+    <reorder_level>5</reorder_level>
+    <last_updated>2026-11-19</last_updated>
+  </item>
+  <item>
+    <product_id>P0078</product_id>
+    <product_name>Everest Grocery Item 078</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>40</quantity_on_hand>
+    <reorder_level>20</reorder_level>
+    <last_updated>2026-11-29</last_updated>
+  </item>
+  <item>
+    <product_id>P0079</product_id>
+    <product_name>Nimbus Electronic Item 079</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>213</quantity_on_hand>
+    <reorder_level>16</reorder_level>
+    <last_updated>2026-12-05</last_updated>
+  </item>
+  <item>
+    <product_id>P0080</product_id>
+    <product_name>Pioneer Home Item 080</product_name>
+    <category>Home</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>180</quantity_on_hand>
+    <reorder_level>30</reorder_level>
+    <last_updated>2026-11-20</last_updated>
+  </item>
+  <item>
+    <product_id>P0081</product_id>
+    <product_name>Nova Office Item 081</product_name>
+    <category>Office</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>156</quantity_on_hand>
+    <reorder_level>6</reorder_level>
+    <last_updated>2026-12-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0082</product_id>
+    <product_name>Apex Clothing Item 082</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>2</quantity_on_hand>
+    <reorder_level>23</reorder_level>
+    <last_updated>2026-12-06</last_updated>
+  </item>
+  <item>
+    <product_id>P0083</product_id>
+    <product_name>Orion Sport Item 083</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>76</quantity_on_hand>
+    <reorder_level>7</reorder_level>
+    <last_updated>2026-11-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0084</product_id>
+    <product_name>Zenith Grocery Item 084</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>240</quantity_on_hand>
+    <reorder_level>7</reorder_level>
+    <last_updated>2026-11-09</last_updated>
+  </item>
+  <item>
+    <product_id>P0085</product_id>
+    <product_name>Vertex Electronic Item 085</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>67</quantity_on_hand>
+    <reorder_level>22</reorder_level>
+    <last_updated>2026-11-08</last_updated>
+  </item>
+  <item>
+    <product_id>P0086</product_id>
+    <product_name>Everest Home Item 086</product_name>
+    <category>Home</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>227</quantity_on_hand>
+    <reorder_level>9</reorder_level>
+    <last_updated>2026-11-07</last_updated>
+  </item>
+  <item>
+    <product_id>P0087</product_id>
+    <product_name>Nimbus Office Item 087</product_name>
+    <category>Office</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>190</quantity_on_hand>
+    <reorder_level>22</reorder_level>
+    <last_updated>2026-12-06</last_updated>
+  </item>
+  <item>
+    <product_id>P0088</product_id>
+    <product_name>Pioneer Clothing Item 088</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>39</quantity_on_hand>
+    <reorder_level>21</reorder_level>
+    <last_updated>2026-11-18</last_updated>
+  </item>
+  <item>
+    <product_id>P0089</product_id>
+    <product_name>Nova Sport Item 089</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>72</quantity_on_hand>
+    <reorder_level>18</reorder_level>
+    <last_updated>2026-11-14</last_updated>
+  </item>
+  <item>
+    <product_id>P0090</product_id>
+    <product_name>Apex Grocery Item 090</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>183</quantity_on_hand>
+    <reorder_level>22</reorder_level>
+    <last_updated>2026-11-22</last_updated>
+  </item>
+  <item>
+    <product_id>P0091</product_id>
+    <product_name>Orion Electronic Item 091</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>52</quantity_on_hand>
+    <reorder_level>27</reorder_level>
+    <last_updated>2026-11-17</last_updated>
+  </item>
+  <item>
+    <product_id>P0092</product_id>
+    <product_name>Zenith Home Item 092</product_name>
+    <category>Home</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>129</quantity_on_hand>
+    <reorder_level>14</reorder_level>
+    <last_updated>2026-12-02</last_updated>
+  </item>
+  <item>
+    <product_id>P0093</product_id>
+    <product_name>Vertex Office Item 093</product_name>
+    <category>Office</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>64</quantity_on_hand>
+    <reorder_level>26</reorder_level>
+    <last_updated>2026-11-04</last_updated>
+  </item>
+  <item>
+    <product_id>P0094</product_id>
+    <product_name>Everest Clothing Item 094</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>23</quantity_on_hand>
+    <reorder_level>19</reorder_level>
+    <last_updated>2026-11-28</last_updated>
+  </item>
+  <item>
+    <product_id>P0095</product_id>
+    <product_name>Nimbus Sport Item 095</product_name>
+    <category>Sports</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>212</quantity_on_hand>
+    <reorder_level>19</reorder_level>
+    <last_updated>2026-11-18</last_updated>
+  </item>
+  <item>
+    <product_id>P0096</product_id>
+    <product_name>Pioneer Grocery Item 096</product_name>
+    <category>Grocery</category>
+    <warehouse_id>WH01</warehouse_id>
+    <quantity_on_hand>11</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-11-01</last_updated>
+  </item>
+  <item>
+    <product_id>P0097</product_id>
+    <product_name>Nova Electronic Item 097</product_name>
+    <category>Electronics</category>
+    <warehouse_id>WH02</warehouse_id>
+    <quantity_on_hand>85</quantity_on_hand>
+    <reorder_level>5</reorder_level>
+    <last_updated>2026-11-09</last_updated>
+  </item>
+  <item>
+    <product_id>P0098</product_id>
+    <product_name>Apex Home Item 098</product_name>
+    <category>Home</category>
+    <warehouse_id>WH03</warehouse_id>
+    <quantity_on_hand>163</quantity_on_hand>
+    <reorder_level>12</reorder_level>
+    <last_updated>2026-11-17</last_updated>
+  </item>
+  <item>
+    <product_id>P0099</product_id>
+    <product_name>Orion Office Item 099</product_name>
+    <category>Office</category>
+    <warehouse_id>WH04</warehouse_id>
+    <quantity_on_hand>41</quantity_on_hand>
+    <reorder_level>5</reorder_level>
+    <last_updated>2026-11-29</last_updated>
+  </item>
+  <item>
+    <product_id>P0100</product_id>
+    <product_name>Zenith Clothing Item 100</product_name>
+    <category>Clothing</category>
+    <warehouse_id>WH05</warehouse_id>
+    <quantity_on_hand>141</quantity_on_hand>
+    <reorder_level>25</reorder_level>
+    <last_updated>2026-11-28</last_updated>
+  </item>
+</inventory>
